@@ -1,1 +1,5 @@
-mcMMO Coming Soon
+# What is mcMMO
+
+# Player Commands
+
+# How To
